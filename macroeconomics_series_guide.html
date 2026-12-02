@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マクロ経済学 17回シリーズ｜学習ガイド</title>
+<style>
+:root{--bg:#f5f6f8;--paper:#fff;--ink:#17202b;--muted:#5b6572;--line:#dce1e7;--accent:#244b70;--soft:#eaf0f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Noto Sans JP",sans-serif}
+header{background:#142b40;color:#fff;padding:42px 22px 34px}header .inner,main{max-width:980px;margin:auto}
+.kicker{font-size:12px;letter-spacing:.12em;color:#c5d3df}h1{font-size:clamp(26px,5vw,38px);line-height:1.3;margin:8px 0 12px}header p{max-width:720px;color:#dbe5ed;margin:0}
+main{padding:24px 18px 60px}.notice{background:#fff7e6;border:1px solid #ead7a7;border-radius:12px;padding:14px 16px;margin:0 0 22px}
+.summary{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+h2{font-size:21px;margin:0 0 12px}h3{font-size:18px;margin:0}p{margin:8px 0}
+.meta{color:var(--muted);font-size:13px}.tag{display:inline-block;background:var(--soft);color:var(--accent);padding:2px 9px;border-radius:999px;font-size:12px;margin-right:6px}
+a{color:#18558a;text-decoration:none}a:hover{text-decoration:underline}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+ul{padding-left:22px;margin:8px 0}li{margin:4px 0}.formula{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f2f4f6;border-radius:6px;padding:2px 6px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.controls input{flex:1;min-width:220px;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font:inherit}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:600;color:var(--accent)}
+footer{color:var(--muted);font-size:13px;margin-top:28px;border-top:1px solid var(--line);padding-top:16px}
+.missing{border:1px dashed #9aa7b4;border-radius:12px;padding:17px;margin:12px 0;background:#fafbfc;color:var(--muted)}
+@media(max-width:600px){.summary{padding:16px}.links{display:block}.links a{display:inline-block;margin:4px 12px 4px 0}}
+</style></head><body>
+<header><div class="inner"><div class="kicker">MACROECONOMICS / READING GUIDE</div>
+<h1>マクロ経済学 17回シリーズ<br>学習ガイド</h1>
+<p>「マクロ経済学 第2版」（二神孝一・堀敬一）をベースにした個人ブログの連載を、記事リンク・論点・主要式・章間の接続で整理したガイド。</p></div></header>
+<main>
+<div class="notice"><strong>確認状況：</strong>2026年12月2日時点で、連載番号が確認できた公開記事は第1〜11回です。第12〜17回は今回の調査では記事を特定できていません。未確認分を推測で補っていません。</div>
+<section class="summary"><h2>この連載の全体像</h2>
+<p>前半は家計・企業・資産市場・貨幣という個別主体と市場を扱い、中盤で閉鎖／開放経済の一般均衡と経済成長を分析し、後半で労働市場と短期の景気変動・政策へ進む構成です。</p>
+<ul><li><b>主体の意思決定：</b>家計の消費・貯蓄、企業の投資、労働供給・需要</li>
+<li><b>市場と均衡：</b>資産市場、貨幣市場、財市場、資金市場、国際収支</li>
+<li><b>長期分析：</b>ソロー・モデル、内生的成長モデル</li>
+<li><b>短期分析：</b>45度線、IS-LM、AD-AS、財政・金融政策</li></ul></section>
+<div class="controls"><input id="filter" type="search" placeholder="回数・テーマ・キーワードで絞り込む"></div>
+<div id="articles"><article class="summary" data-search="1 マクロ経済学の考え方 マクロ経済学が扱う集計的な経済活動を定義し、家計・企業・政府を主要主体として整理する。国民経済計算ではgdpを生産・分配・支出の三面から捉え、三面等価の関係を確認する。国際収支、物価水準の測定、マクロ分析の視点も導入する。 gdpの三面等価：生産額＝分配所得＝支出額（在庫変動・統計上の調整を含む） 支出面の基本式：y = c + i + g + nx 物価・実質値・名目値を区別し、経済活動の規模と価格変化を分けて捉える 以後の各章で使う国民経済計算と主体の定義を与える導入章。">
+<div><span class="tag">第1回</span><span class="meta">2021-09-25</span></div>
+<h2>マクロ経済学の考え方</h2><p>マクロ経済学が扱う集計的な経済活動を定義し、家計・企業・政府を主要主体として整理する。国民経済計算ではGDPを生産・分配・支出の三面から捉え、三面等価の関係を確認する。国際収支、物価水準の測定、マクロ分析の視点も導入する。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>GDPの三面等価：生産額＝分配所得＝支出額（在庫変動・統計上の調整を含む）</li><li>支出面の基本式：Y = C + I + G + NX</li><li>物価・実質値・名目値を区別し、経済活動の規模と価格変化を分けて捉える</li></ul><p><b>前後の章との接続：</b>以後の各章で使う国民経済計算と主体の定義を与える導入章。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/09/25/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="2 家計の消費・貯蓄行動 可処分所得を消費と貯蓄に配分する家計行動を扱う。平均消費性向・限界消費性向、消費関数、恒常所得仮説・ライフサイクル仮説などを整理し、補論では異時点間の最適消費計画と双曲割引を扱う。 貯蓄：s = yᴰ − c 平均消費性向：c / yᴰ、限界消費性向：dc / dyᴰ 2期間の標準的な予算制約：c₁ + c₂/(1+r) = y₁ + y₂/(1+r)（初期資産・税等を省略） 最適消費では、現在消費と将来消費の限界代替率が利子率を反映した異時点間価格に一致する 家計の選択を、単年度の所得・消費関係から異時点間の最適化へ拡張する。">
+<div><span class="tag">第2回</span><span class="meta">2021-10-02</span></div>
+<h2>家計の消費・貯蓄行動</h2><p>可処分所得を消費と貯蓄に配分する家計行動を扱う。平均消費性向・限界消費性向、消費関数、恒常所得仮説・ライフサイクル仮説などを整理し、補論では異時点間の最適消費計画と双曲割引を扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>貯蓄：S = Yᴰ − C</li><li>平均消費性向：C / Yᴰ、限界消費性向：dC / dYᴰ</li><li>2期間の標準的な予算制約：C₁ + C₂/(1+r) = Y₁ + Y₂/(1+r)（初期資産・税等を省略）</li><li>最適消費では、現在消費と将来消費の限界代替率が利子率を反映した異時点間価格に一致する</li></ul><p><b>前後の章との接続：</b>家計の選択を、単年度の所得・消費関係から異時点間の最適化へ拡張する。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/10/02/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="3 企業の設備投資行動 投資のgdp構成上の役割と、現在の投資が将来の資本ストックを形成する二面性を説明する。新古典派投資理論、調整費用モデル、その他の投資を扱う。 資本蓄積：kₜ₊₁ = (1−δ)kₜ + iₜ したがって粗投資：iₜ = kₜ₊₁ − kₜ + δkₜ 新古典派では、資本の限界収益と資本コストの比較が望ましい資本ストックを決める 調整費用があると、投資を一度に大きく変えることに費用が生じ、投資経路は平滑化される 第2回の家計貯蓄と対になる企業側の資本需要を説明し、後の資本市場均衡・成長理論につながる。">
+<div><span class="tag">第3回</span><span class="meta">2021-10-09</span></div>
+<h2>企業の設備投資行動</h2><p>投資のGDP構成上の役割と、現在の投資が将来の資本ストックを形成する二面性を説明する。新古典派投資理論、調整費用モデル、その他の投資を扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>資本蓄積：Kₜ₊₁ = (1−δ)Kₜ + Iₜ</li><li>したがって粗投資：Iₜ = Kₜ₊₁ − Kₜ + δKₜ</li><li>新古典派では、資本の限界収益と資本コストの比較が望ましい資本ストックを決める</li><li>調整費用があると、投資を一度に大きく変えることに費用が生じ、投資経路は平滑化される</li></ul><p><b>前後の章との接続：</b>第2回の家計貯蓄と対になる企業側の資本需要を説明し、後の資本市場均衡・成長理論につながる。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/10/09/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="4 資産市場 資産市場の役割を、異時点間の資金移転とリスクの評価・再配分として整理する。無裁定条件による資産価格、金利の期間構造、名目・実質利子率、リスクプレミアム、合理的バブルを扱う。 安全資産の収益率は、利息・配当と価格変化を現在価格で割ったもの 危険資産の期待収益率＝安全資産利子率＋リスク・プレミアム（記事の記号ではρ） フィッシャー関係の近似：名目利子率 ≈ 実質利子率＋期待インフレ率 無裁定条件は、同じリスク・収益の資産に裁定機会が残らないよう価格を結びつける 第2・3回の貯蓄と投資を金融市場で接続し、利子率・資産価格の決定を扱う。">
+<div><span class="tag">第4回</span><span class="meta">2021-10-16</span></div>
+<h2>資産市場</h2><p>資産市場の役割を、異時点間の資金移転とリスクの評価・再配分として整理する。無裁定条件による資産価格、金利の期間構造、名目・実質利子率、リスクプレミアム、合理的バブルを扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>安全資産の収益率は、利息・配当と価格変化を現在価格で割ったもの</li><li>危険資産の期待収益率＝安全資産利子率＋リスク・プレミアム（記事の記号ではρ）</li><li>フィッシャー関係の近似：名目利子率 ≈ 実質利子率＋期待インフレ率</li><li>無裁定条件は、同じリスク・収益の資産に裁定機会が残らないよう価格を結びつける</li></ul><p><b>前後の章との接続：</b>第2・3回の貯蓄と投資を金融市場で接続し、利子率・資産価格の決定を扱う。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/10/16/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="5 貨幣と銀行行動 貨幣の機能と流動性、銀行のバランスシート、貨幣供給・貨幣需要、インフレーションを扱う。貨幣が交換手段・価値尺度・価値貯蔵手段として機能する理由を整理する。 貨幣の3機能：価値尺度・交換手段・価値貯蔵手段 貨幣需要は取引・資産保有の動機と利子率などに依存する 銀行貸出・預金創造と中央銀行のマネタリーベースを区別する 貨幣数量説の基本形：mv = py（速度v一定等の仮定の下で物価と貨幣量の関係を考える） 資産市場の議論を貨幣・銀行へ広げ、後の貨幣市場均衡と物価水準の決定を支える。">
+<div><span class="tag">第5回</span><span class="meta">2021-10-23</span></div>
+<h2>貨幣と銀行行動</h2><p>貨幣の機能と流動性、銀行のバランスシート、貨幣供給・貨幣需要、インフレーションを扱う。貨幣が交換手段・価値尺度・価値貯蔵手段として機能する理由を整理する。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>貨幣の3機能：価値尺度・交換手段・価値貯蔵手段</li><li>貨幣需要は取引・資産保有の動機と利子率などに依存する</li><li>銀行貸出・預金創造と中央銀行のマネタリーベースを区別する</li><li>貨幣数量説の基本形：MV = PY（速度V一定等の仮定の下で物価と貨幣量の関係を考える）</li></ul><p><b>前後の章との接続：</b>資産市場の議論を貨幣・銀行へ広げ、後の貨幣市場均衡と物価水準の決定を支える。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/10/23/050000_1" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="6 閉鎖経済における長期経済 資本のみを生産要素とし、不確実性のない2期間の閉鎖経済を基本設定として、財市場・資金市場・政府・貨幣市場の相互作用を分析する。gdp、実質利子率、物価水準などを内生的に決定し、比較静学を行う。 閉鎖経済の財市場では、産出・消費・投資・政府支出の整合性が必要 資金市場では、貯蓄と投資が実質利子率を通じて調整される 政府の租税・支出・国債発行は民間貯蓄や資本市場均衡に影響する 貨幣市場の均衡を通じて名目貨幣量と物価水準の関係を考える 家計・企業・政府・金融市場を一つの一般均衡体系に統合する章。">
+<div><span class="tag">第6回</span><span class="meta">2021-10-30</span></div>
+<h2>閉鎖経済における長期経済</h2><p>資本のみを生産要素とし、不確実性のない2期間の閉鎖経済を基本設定として、財市場・資金市場・政府・貨幣市場の相互作用を分析する。GDP、実質利子率、物価水準などを内生的に決定し、比較静学を行う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>閉鎖経済の財市場では、産出・消費・投資・政府支出の整合性が必要</li><li>資金市場では、貯蓄と投資が実質利子率を通じて調整される</li><li>政府の租税・支出・国債発行は民間貯蓄や資本市場均衡に影響する</li><li>貨幣市場の均衡を通じて名目貨幣量と物価水準の関係を考える</li></ul><p><b>前後の章との接続：</b>家計・企業・政府・金融市場を一つの一般均衡体系に統合する章。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/10/30/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="7 開放経済における長期経済 海外との財・資金取引を導入し、gdp・経常収支・為替レートの決定を分析する。経常収支赤字の持続可能性、貯蓄と投資の国際的な関係、購買力平価の実証研究も扱う。 開放経済の財市場：y = c + i + g + nx 経常収支は純輸出に海外との所得収支等を加えた概念 国民貯蓄と投資の差が経常収支に対応する（定義・統計上の調整を除く） 購買力平価（ppp）は、同一財バスケットの価格を共通通貨で比較する為替レートの長期的基準を与える 第6回の閉鎖経済モデルに海外部門を加え、国際資本移動・為替・経常収支を分析する。">
+<div><span class="tag">第7回</span><span class="meta">2021-11-06</span></div>
+<h2>開放経済における長期経済</h2><p>海外との財・資金取引を導入し、GDP・経常収支・為替レートの決定を分析する。経常収支赤字の持続可能性、貯蓄と投資の国際的な関係、購買力平価の実証研究も扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>開放経済の財市場：Y = C + I + G + NX</li><li>経常収支は純輸出に海外との所得収支等を加えた概念</li><li>国民貯蓄と投資の差が経常収支に対応する（定義・統計上の調整を除く）</li><li>購買力平価（PPP）は、同一財バスケットの価格を共通通貨で比較する為替レートの長期的基準を与える</li></ul><p><b>前後の章との接続：</b>第6回の閉鎖経済モデルに海外部門を加え、国際資本移動・為替・経常収支を分析する。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/11/06/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="8 経済成長の理論ⅰ：ソロー・モデル 生産関数と資本蓄積式を中心に、貯蓄率・減耗率・人口成長率が資本とgdpの水準をどう決めるかを分析する。定常状態、黄金律、技術進歩を導入した成長率、成長に関する実証研究を扱う。 生産関数の代表例：y = f(k,l) = kᵅl¹⁻ᵅ 資本蓄積：k̇ = sy − δk（人口成長・技術進歩なしの基本形） 労働者1人当たりでは k̇ = sf(k) − (n+δ)k（技術進歩なし） 定常状態は投資が減耗・人口増加による必要投資をちょうど補う点 黄金律は定常状態の消費を最大化する資本蓄積水準 第6回の資本蓄積を多期間の成長過程へ展開し、長期成長と水準効果を区別する。">
+<div><span class="tag">第8回</span><span class="meta">2021-12-04</span></div>
+<h2>経済成長の理論Ⅰ：ソロー・モデル</h2><p>生産関数と資本蓄積式を中心に、貯蓄率・減耗率・人口成長率が資本とGDPの水準をどう決めるかを分析する。定常状態、黄金律、技術進歩を導入した成長率、成長に関する実証研究を扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>生産関数の代表例：Y = F(K,L) = KᵅL¹⁻ᵅ</li><li>資本蓄積：K̇ = sY − δK（人口成長・技術進歩なしの基本形）</li><li>労働者1人当たりでは k̇ = sf(k) − (n+δ)k（技術進歩なし）</li><li>定常状態は投資が減耗・人口増加による必要投資をちょうど補う点</li><li>黄金律は定常状態の消費を最大化する資本蓄積水準</li></ul><p><b>前後の章との接続：</b>第6回の資本蓄積を多期間の成長過程へ展開し、長期成長と水準効果を区別する。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2021/12/04/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="9 経済成長の理論ⅱ：内生的成長モデル ソロー・モデルで外生とされた技術進歩を、企業の研究開発・知識蓄積・人的資本形成などの経済主体の選択から説明する。質のはしごモデル、公共サービスを含むモデル、akモデル、学習効果・人的資本モデルを扱う。 研究開発は新製品・品質改善を生み、知識の蓄積を通じて生産性を高める 特許等の知的財産制度は研究開発投資の収益を確保し、革新の誘因を作る ak型の基本形：y = ak。広義の資本の限界生産性が逓減しない場合、持続的成長が可能となる 人的資本・公共サービス・学習効果も、長期成長率を内生化する経路となる 第8回における技術進歩の外生性を緩め、制度・政策・企業の革新行動と成長の関係を考える。">
+<div><span class="tag">第9回</span><span class="meta">2022-11-27</span></div>
+<h2>経済成長の理論Ⅱ：内生的成長モデル</h2><p>ソロー・モデルで外生とされた技術進歩を、企業の研究開発・知識蓄積・人的資本形成などの経済主体の選択から説明する。質のはしごモデル、公共サービスを含むモデル、AKモデル、学習効果・人的資本モデルを扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>研究開発は新製品・品質改善を生み、知識の蓄積を通じて生産性を高める</li><li>特許等の知的財産制度は研究開発投資の収益を確保し、革新の誘因を作る</li><li>AK型の基本形：Y = AK。広義の資本の限界生産性が逓減しない場合、持続的成長が可能となる</li><li>人的資本・公共サービス・学習効果も、長期成長率を内生化する経路となる</li></ul><p><b>前後の章との接続：</b>第8回における技術進歩の外生性を緩め、制度・政策・企業の革新行動と成長の関係を考える。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2022/11/27/050000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="10 労働市場 失業の定義・分類から出発し、家計の労働供給と企業の労働需要による均衡賃金・雇用量を導く。実質賃金の下方硬直性、インサイダー・アウトサイダー理論、効率賃金、ジョブ・サーチ、構造的失業、マッチングを扱う。 家計の効用：u(c,h)=u(c)+z(h)。余暇hと消費cを選択する 労働供給の最適条件：z′(h)/u′(c)=w/p（余暇と消費の限界代替率＝実質賃金） 企業の利潤：π = p·f(l) − w·l。最適条件：f′(l)=w/p 失業の説明には、賃金の硬直性だけでなく、情報・探索費用・求人と求職者のミスマッチが重要 マッチング関数の例：m(u,v)=αuᵝv¹⁻ᵝ 完全競争的な労働市場の均衡だけでは説明しきれない失業を、制度・情報・摩擦を含めて分析する。">
+<div><span class="tag">第10回</span><span class="meta">2024-12-10</span></div>
+<h2>労働市場</h2><p>失業の定義・分類から出発し、家計の労働供給と企業の労働需要による均衡賃金・雇用量を導く。実質賃金の下方硬直性、インサイダー・アウトサイダー理論、効率賃金、ジョブ・サーチ、構造的失業、マッチングを扱う。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>家計の効用：U(C,H)=u(C)+z(H)。余暇Hと消費Cを選択する</li><li>労働供給の最適条件：z′(H)/u′(C)=W/P（余暇と消費の限界代替率＝実質賃金）</li><li>企業の利潤：Π = P·F(L) − W·L。最適条件：F′(L)=W/P</li><li>失業の説明には、賃金の硬直性だけでなく、情報・探索費用・求人と求職者のミスマッチが重要</li><li>マッチング関数の例：M(U,V)=αUᵝV¹⁻ᵝ</li></ul><p><b>前後の章との接続：</b>完全競争的な労働市場の均衡だけでは説明しきれない失業を、制度・情報・摩擦を含めて分析する。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2024/12/10/190000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article><article class="summary" data-search="11 閉鎖経済での短期の経済分析 短期には期待と現実がずれ、価格調整が十分に働かない可能性を前提に、45度線分析、is-lm、総需要・総供給、景気循環と財政・金融政策を扱う。マクロ計量モデルとルーカス批判にも触れる。 45度線分析：計画支出と産出の一致から短期均衡所得を求める is曲線：財市場を均衡させる所得と利子率の組合せ lm曲線：貨幣市場を均衡させる所得と利子率の組合せ is-lmの交点で財市場・貨幣市場が同時均衡する ad-as分析で物価水準と産出の関係を扱い、財政・金融政策の波及を検討する ルーカス批判：政策ルールが変われば期待・行動パラメータも変わりうるため、過去の推定関係をそのまま政策評価に使えない 第6・7回の長期均衡と対照的に、価格硬直性の下で産出・雇用が需要変動に反応する短期分析をまとめる。">
+<div><span class="tag">第11回</span><span class="meta">2024-12-22</span></div>
+<h2>閉鎖経済での短期の経済分析</h2><p>短期には期待と現実がずれ、価格調整が十分に働かない可能性を前提に、45度線分析、IS-LM、総需要・総供給、景気循環と財政・金融政策を扱う。マクロ計量モデルとルーカス批判にも触れる。</p>
+<details><summary>主要概念・式を確認</summary><ul><li>45度線分析：計画支出と産出の一致から短期均衡所得を求める</li><li>IS曲線：財市場を均衡させる所得と利子率の組合せ</li><li>LM曲線：貨幣市場を均衡させる所得と利子率の組合せ</li><li>IS-LMの交点で財市場・貨幣市場が同時均衡する</li><li>AD-AS分析で物価水準と産出の関係を扱い、財政・金融政策の波及を検討する</li><li>ルーカス批判：政策ルールが変われば期待・行動パラメータも変わりうるため、過去の推定関係をそのまま政策評価に使えない</li></ul><p><b>前後の章との接続：</b>第6・7回の長期均衡と対照的に、価格硬直性の下で産出・雇用が需要変動に反応する短期分析をまとめる。</p></details>
+<div class="links"><a href="https://power-of-awareness.com/entry/2024/12/22/120000" target="_blank" rel="noopener">元記事を開く ↗</a></div>
+</article></div>
+<section class="missing"><b>第12〜17回：未確認</b><p>元ブログ内で連載番号12/17〜17/17の公開記事を確認できませんでした。第11回の記事にも、今回確認できた範囲では次回記事へのリンクが見当たりません。記事が非公開・未公開・別URLである可能性があるため、存在を断定していません。</p></section>
+<section class="summary"><h2>学習時の使い方</h2><ol><li>まず元記事で定義・前提・図表を確認する。</li><li>各章の式について、内生変数・外生変数・制約条件を自分で書き分ける。</li><li>演習問題を解き、均衡条件を導出できるか確認する。</li><li>章をまたいで、家計貯蓄→資金市場→投資→資本蓄積のように接続する。</li></ol>
+<p class="meta">注：このページは学習用の要約・索引であり、原記事の転載ではありません。数式は理解の補助として標準的な表記に整えた箇所があります。厳密な記号・仮定・導出は各原記事を参照してください。</p></section>
+<footer>出典：<a href="https://power-of-awareness.com/entry/2021/09/25/050000">「大人の教養・知識・気付き」を伸ばすブログ｜マクロ経済学シリーズ</a><br>最終確認日：2026-12-02</footer>
+</main>
+<script>
+const box=document.getElementById('filter');
+box.addEventListener('input',()=>{const q=box.value.trim().toLowerCase();document.querySelectorAll('#articles article').forEach(a=>{a.hidden=!a.dataset.search.includes(q)})});
+</script></body></html>
